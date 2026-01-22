@@ -9,7 +9,7 @@ namespace RainyGame.Systems;
 public class LevelManager
 {
     public int CurrentLevel { get; private set; } = 1;
-    public float LevelDuration { get; set; } = 60f;
+    public float LevelDuration { get; set; } = 30f;
     public float RemainingTime { get; private set; }
     public float MaxTotalWetness { get; set; } = 200f;
     public float MaxInkLength { get; set; } = 1200f;
@@ -113,7 +113,7 @@ public class LevelManager
     {
         CurrentLevel = level;
         MaxInkLength = 1200f - (level - 1) * 50f;
-        LevelDuration = 60f - (level - 1) * 2f;
+        LevelDuration = 30f - (level - 1) * 2f;
         Restart();
     }
     
